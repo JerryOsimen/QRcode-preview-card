@@ -64,7 +64,7 @@ This is a solution to a  front end mentor challenge, the challenge was to build 
 
 ## Author
 
-- Website - [Jerry Osimen](https://jerryosimen.github.io/QRcode-preview-card/)
+- Website - [QR-code preview card](https://jerryosimen.github.io/QRcode-preview-card/)
 
 - Frontend Mentor - [@JerryOsimen](https://www.frontendmentor.io/profile/JerryOsimen)
 
