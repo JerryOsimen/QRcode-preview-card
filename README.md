@@ -53,7 +53,7 @@ This is a solution to a  front end mentor challenge, the challenge was to build 
 - I am going to continue working on proper responsiveness of website.
 ### Useful resources
 
-- [where i got the project challenge](https://www.frontendmentor.io/challenges) - i am looking forward to using this website for more challenges.
+- [where i got the project challenge: Frontend mentor](https://www.frontendmentor.io/challenges) - i am looking forward to using this website for more challenges.
 
 ### AI Collaboration
 - I used chatgpt for clarity and better understanding of the codes that were confusing and those i needed to add to my codes to make the website more responsive.
