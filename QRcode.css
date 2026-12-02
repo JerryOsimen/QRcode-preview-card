@@ -11,7 +11,7 @@ main{background:white; max-width:90vw; border-radius:15px; padding-bottom:40px}
 @media(min-width:800px) {
    body{display:flex; justify-content:center; align-items:center; height:100vh}
    .container{max-width:1200px; min-height:40%; max-height:1000px; padding:10% 0;}
-   main{max-width:20vw}
+   main{max-width:320px}
 }
 
 
